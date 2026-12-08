@@ -1,1 +1,1 @@
-window.MovieBoxSelectedTallySeed={"counts":{"android":490,"windows":510,"samsung-tv":157,"android-tv":129,"android-native":134},"observedAt":"2026-11-25T19:20:13+00:00"};
+window.MovieBoxSelectedTallySeed={counts:{android:599,windows:1076,"samsung-tv":194,"android-tv":298,"android-native":451},observedAt:"2026-12-08T11:29:28+00:00"};
