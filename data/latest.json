@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "observedAt": "2026-11-25T19:20:13+00:00",
+  "observedAt": "2026-12-08T11:29:28+00:00",
   "repositories": [
     {
       "name": "moviebox-android",
@@ -16,7 +16,7 @@
             {
               "id": 744847608,
               "name": "MovieBox-Android-0.2.0.apk",
-              "count": 307,
+              "count": 403,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android/releases/download/v0.2.0/MovieBox-Android-0.2.0.apk",
               "size": 67368390,
@@ -44,7 +44,7 @@
             {
               "id": 740994538,
               "name": "MovieBox-Android-0.1.0.apk",
-              "count": 183,
+              "count": 196,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android/releases/download/v0.1.0/MovieBox-Android-0.1.0.apk",
               "size": 67352006,
@@ -65,7 +65,7 @@
         }
       ],
       "kinds": {
-        "apk": 490,
+        "apk": 599,
         "installer": 0,
         "portable": 0,
         "tv_bundle": 0,
@@ -73,8 +73,8 @@
         "checksums": 6,
         "other": 0
       },
-      "packages": 490,
-      "allAssets": 496,
+      "packages": 599,
+      "allAssets": 605,
       "latestTag": "v0.2.0"
     },
     {
@@ -91,7 +91,7 @@
             {
               "id": 783744859,
               "name": "cryptographic-integrity-0.10.5.json",
-              "count": 1,
+              "count": 4,
               "kind": "other",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/cryptographic-integrity-0.10.5.json",
               "size": 696,
@@ -101,7 +101,7 @@
             {
               "id": 783743855,
               "name": "MovieBox-Desktop-0.10.5-windows-x64.zip",
-              "count": 11,
+              "count": 167,
               "kind": "portable",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/MovieBox-Desktop-0.10.5-windows-x64.zip",
               "size": 60975907,
@@ -111,7 +111,7 @@
             {
               "id": 783744697,
               "name": "MovieBox-Desktop-0.10.5-windows-x64.zip.sha256",
-              "count": 1,
+              "count": 2,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/MovieBox-Desktop-0.10.5-windows-x64.zip.sha256",
               "size": 106,
@@ -121,7 +121,7 @@
             {
               "id": 783744747,
               "name": "MovieBox-Publisher.cer",
-              "count": 0,
+              "count": 1,
               "kind": "other",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/MovieBox-Publisher.cer",
               "size": 1072,
@@ -131,7 +131,7 @@
             {
               "id": 783743585,
               "name": "MovieBox-Setup-0.10.5-windows-x64.exe",
-              "count": 43,
+              "count": 444,
               "kind": "installer",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/MovieBox-Setup-0.10.5-windows-x64.exe",
               "size": 44342264,
@@ -141,7 +141,7 @@
             {
               "id": 783743821,
               "name": "MovieBox-Setup-0.10.5-windows-x64.exe.sha256",
-              "count": 1,
+              "count": 8,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/MovieBox-Setup-0.10.5-windows-x64.exe.sha256",
               "size": 104,
@@ -151,7 +151,7 @@
             {
               "id": 783744894,
               "name": "RELEASE-NOTES-0.10.5-windows.md",
-              "count": 1,
+              "count": 2,
               "kind": "other",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/RELEASE-NOTES-0.10.5-windows.md",
               "size": 2057,
@@ -161,7 +161,7 @@
             {
               "id": 783744823,
               "name": "SHA256SUMS-windows-0.10.5.txt",
-              "count": 2,
+              "count": 4,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.5/SHA256SUMS-windows-0.10.5.txt",
               "size": 499,
@@ -189,7 +189,7 @@
             {
               "id": 780178307,
               "name": "MovieBox-Desktop-0.10.4-windows-x64.zip",
-              "count": 22,
+              "count": 24,
               "kind": "portable",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.4/MovieBox-Desktop-0.10.4-windows-x64.zip",
               "size": 60966779,
@@ -219,7 +219,7 @@
             {
               "id": 780178116,
               "name": "MovieBox-Setup-0.10.4-windows-x64.exe",
-              "count": 31,
+              "count": 34,
               "kind": "installer",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.4/MovieBox-Setup-0.10.4-windows-x64.exe",
               "size": 44351064,
@@ -267,7 +267,7 @@
             {
               "id": 748121556,
               "name": "MovieBox-Desktop-0.10.3-windows-x64.zip",
-              "count": 80,
+              "count": 81,
               "kind": "portable",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.3/MovieBox-Desktop-0.10.3-windows-x64.zip",
               "size": 58994941,
@@ -287,7 +287,7 @@
             {
               "id": 748121235,
               "name": "MovieBox-Setup-0.10.3-windows-x64.exe",
-              "count": 202,
+              "count": 203,
               "kind": "installer",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.3/MovieBox-Setup-0.10.3-windows-x64.exe",
               "size": 42459520,
@@ -451,7 +451,7 @@
             {
               "id": 747473228,
               "name": "MovieBox-Desktop-0.10.1-windows-x64.zip",
-              "count": 2,
+              "count": 3,
               "kind": "portable",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.10.1/MovieBox-Desktop-0.10.1-windows-x64.zip",
               "size": 58989859,
@@ -807,7 +807,7 @@
             {
               "id": 745145988,
               "name": "MovieBox-Setup-0.7.0-windows-x64.exe",
-              "count": 16,
+              "count": 17,
               "kind": "installer",
               "url": "https://github.com/emransm877/moviebox-desktop/releases/download/v0.7.0/MovieBox-Setup-0.7.0-windows-x64.exe",
               "size": 42412135,
@@ -973,15 +973,15 @@
       ],
       "kinds": {
         "apk": 0,
-        "installer": 362,
-        "portable": 148,
+        "installer": 768,
+        "portable": 308,
         "tv_bundle": 0,
         "tv_widget": 0,
-        "checksums": 71,
-        "other": 15
+        "checksums": 81,
+        "other": 20
       },
-      "packages": 510,
-      "allAssets": 596,
+      "packages": 1076,
+      "allAssets": 1177,
       "latestTag": "v0.10.5"
     },
     {
@@ -998,7 +998,7 @@
             {
               "id": 780181362,
               "name": "MovieBox-TV-0.9.3-install-bundle.zip",
-              "count": 30,
+              "count": 63,
               "kind": "tv_bundle",
               "url": "https://github.com/emransm877/moviebox-tizen/releases/download/v0.9.3/MovieBox-TV-0.9.3-install-bundle.zip",
               "size": 471185,
@@ -1008,7 +1008,7 @@
             {
               "id": 780181615,
               "name": "MovieBox-TV-0.9.3-install-bundle.zip.sha256",
-              "count": 1,
+              "count": 2,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-tizen/releases/download/v0.9.3/MovieBox-TV-0.9.3-install-bundle.zip.sha256",
               "size": 104,
@@ -1018,7 +1018,7 @@
             {
               "id": 780181469,
               "name": "MovieBox-TV-0.9.3-unsigned.wgt",
-              "count": 2,
+              "count": 6,
               "kind": "tv_widget",
               "url": "https://github.com/emransm877/moviebox-tizen/releases/download/v0.9.3/MovieBox-TV-0.9.3-unsigned.wgt",
               "size": 501854,
@@ -1048,7 +1048,7 @@
             {
               "id": 780181781,
               "name": "SHA256SUMS-tizen-0.9.3.txt",
-              "count": 1,
+              "count": 2,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-tizen/releases/download/v0.9.3/SHA256SUMS-tizen-0.9.3.txt",
               "size": 298,
@@ -1782,13 +1782,13 @@
         "apk": 0,
         "installer": 0,
         "portable": 0,
-        "tv_bundle": 122,
-        "tv_widget": 35,
-        "checksums": 63,
+        "tv_bundle": 155,
+        "tv_widget": 39,
+        "checksums": 65,
         "other": 1
       },
-      "packages": 157,
-      "allAssets": 221,
+      "packages": 194,
+      "allAssets": 260,
       "latestTag": "v0.9.3"
     },
     {
@@ -1825,7 +1825,7 @@
             {
               "id": 780172612,
               "name": "MovieBox-Android-TV-0.2.0.apk",
-              "count": 78,
+              "count": 246,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-tv/releases/download/v0.2.0/MovieBox-Android-TV-0.2.0.apk",
               "size": 5136440,
@@ -1835,7 +1835,7 @@
             {
               "id": 780172884,
               "name": "MovieBox-Android-TV-0.2.0.apk.sha256",
-              "count": 1,
+              "count": 2,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-android-tv/releases/download/v0.2.0/MovieBox-Android-TV-0.2.0.apk.sha256",
               "size": 97,
@@ -1853,7 +1853,7 @@
             {
               "id": 773729053,
               "name": "MovieBox-Android-TV-0.1.0.apk",
-              "count": 51,
+              "count": 52,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-tv/releases/download/v0.1.0/MovieBox-Android-TV-0.1.0.apk",
               "size": 5060565,
@@ -1874,16 +1874,16 @@
         }
       ],
       "kinds": {
-        "apk": 129,
+        "apk": 298,
         "installer": 0,
         "portable": 0,
         "tv_bundle": 0,
         "tv_widget": 0,
-        "checksums": 8,
+        "checksums": 9,
         "other": 1
       },
-      "packages": 129,
-      "allAssets": 138,
+      "packages": 298,
+      "allAssets": 308,
       "latestTag": "v0.2.0"
     },
     {
@@ -1900,7 +1900,7 @@
             {
               "id": 792783995,
               "name": "MovieBox-Android-App-0.1.4.apk",
-              "count": 0,
+              "count": 308,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.4/MovieBox-Android-App-0.1.4.apk",
               "size": 7439917,
@@ -1910,7 +1910,7 @@
             {
               "id": 792784146,
               "name": "MovieBox-Android-App-0.1.4-source.zip",
-              "count": 0,
+              "count": 20,
               "kind": "other",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.4/MovieBox-Android-App-0.1.4-source.zip",
               "size": 16756714,
@@ -1920,7 +1920,7 @@
             {
               "id": 792784332,
               "name": "SHA256SUMS.txt",
-              "count": 0,
+              "count": 4,
               "kind": "checksums",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.4/SHA256SUMS.txt",
               "size": 203,
@@ -1938,7 +1938,7 @@
             {
               "id": 792409274,
               "name": "MovieBox-Android-App-0.1.3.apk",
-              "count": 3,
+              "count": 4,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.3/MovieBox-Android-App-0.1.3.apk",
               "size": 7424219,
@@ -1986,7 +1986,7 @@
             {
               "id": 791964588,
               "name": "MovieBox-Android-App-0.1.2.apk",
-              "count": 6,
+              "count": 8,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.2/MovieBox-Android-App-0.1.2.apk",
               "size": 7415793,
@@ -2102,7 +2102,7 @@
             {
               "id": 780243126,
               "name": "MovieBox-Android-App-0.1.0.apk",
-              "count": 64,
+              "count": 70,
               "kind": "apk",
               "url": "https://github.com/emransm877/moviebox-android-native/releases/download/v0.1.0/MovieBox-Android-App-0.1.0.apk",
               "size": 4750201,
@@ -2123,16 +2123,16 @@
         }
       ],
       "kinds": {
-        "apk": 134,
+        "apk": 451,
         "installer": 0,
         "portable": 0,
         "tv_bundle": 0,
         "tv_widget": 0,
-        "checksums": 10,
-        "other": 3
+        "checksums": 14,
+        "other": 23
       },
-      "packages": 134,
-      "allAssets": 147,
+      "packages": 451,
+      "allAssets": 488,
       "latestTag": "v0.1.4"
     }
   ]
